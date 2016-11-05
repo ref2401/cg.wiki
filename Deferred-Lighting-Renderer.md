@@ -1,4 +1,3 @@
-# Deferred lighting renderer
 You can rotate camera holding the middle mouse button down. The rotation is similar to Blender.
 
 ## Renderer outline
