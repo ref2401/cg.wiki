@@ -4,7 +4,7 @@ You can rotate camera holding the middle mouse button down. The rotation is simi
 ## Renderer outline
 Deferred lighting is divided into three main and three optional passes. You can read more about the deferred lighting approach [here](http://www.realtimerendering.com/blog/deferred-lighting-approaches/).
 
-Deferred lighting renderer uses persistent mapped buffer technique for multi-indirect rendering. Draw indirect buffer uses triple buffering technique to mitigate synchronization with OpenGL command queue. Draw call index buffer is used for gl_DrawID simulation. It is a static buffer object that contains ordered sequence of integers [0, batch_size). The bach_size value is limited by shader's input limitations such as the max number of uniform component and max combined texture units. The final bach_size value equals to 13. To investigate the reason check comments in shader all the files from [data/deferred_lighting_shaders/](../../../data/deferred_lighting_shaders/)
+Deferred lighting renderer uses persistent mapped buffer technique for multi-indirect rendering. Draw indirect buffer uses triple buffering technique to mitigate synchronization with OpenGL command queue. Draw call index buffer is used for gl_DrawID simulation. It is a static buffer object that contains ordered sequence of integers [0, batch_size). The bach_size value is limited by shader's input limitations such as the max number of uniform component and max combined texture units. The final bach_size value equals to 13. To investigate the reason check comments in shader all the files from [data/deferred_lighting_shaders/](https://github.com/ref2401/cg/tree/master/data/deferred_lighting_shaders)
 
 1. GBuffer_pass _(main pass)_.
 
@@ -44,25 +44,25 @@ Deferred lighting renderer uses persistent mapped buffer technique for multi-ind
 
 ### The final image.
 
-![The final image](../../../screenshots/deferred_lighting_renderer/0_final_ldr.png)
+![The final image](https://cloud.githubusercontent.com/assets/10673999/20030719/9cac9768-a37b-11e6-97e2-489051602086.png)
 
 ### Gbuffer_pass ```tex_nds``` texture.
 
-![gbuffer_pass](../../../screenshots/deferred_lighting_renderer/1_gbuffer_pass.png)
+![gbuffer_pass](https://cloud.githubusercontent.com/assets/10673999/20030720/a008e89e-a37b-11e6-8ea9-6afea57434db.png)
 
 ### Lighting_pass
 
 ```tex_lighting_ambient_term``` texture.
 
-![lighting_pass_ambient_term](../../../screenshots/deferred_lighting_renderer/2_1_lighting_pass_ambient_term.png)
+![lighting_pass_ambient_term](https://cloud.githubusercontent.com/assets/10673999/20030721/a2166ff8-a37b-11e6-813f-80a85cf0ece5.png)
 
 ```tex_lighting_diffuse_term``` texture.
 
-![tex_lighting_diffuse_term](../../../screenshots/deferred_lighting_renderer/2_2_lighting_pass_diffuse_term.png)
+![tex_lighting_diffuse_term](https://cloud.githubusercontent.com/assets/10673999/20030722/a3ed6188-a37b-11e6-9c80-42166829fee1.png)
 
 ```tex_lighting_specular_term``` texture.
 
-![tex_lighting_specular_term](../../../screenshots/deferred_lighting_renderer/2_3_lighting_pass_specular_term.png)
+![tex_lighting_specular_term](https://cloud.githubusercontent.com/assets/10673999/20030723/a6c85912-a37b-11e6-8e1c-4600c12abd93.png)
 
 ### Shadow_map_pass
 
@@ -73,10 +73,10 @@ contains ```std::numeric_limits<float>::max()``` texels where there is no object
 
 The size of ```tex_ssao_map``` is reduced twice to gain some performance advantage.
 
-![tex_ssao_map](../../../screenshots/deferred_lighting_renderer/4_ssao_pass.png)
+![tex_ssao_map](https://cloud.githubusercontent.com/assets/10673999/20030724/aa7175ee-a37b-11e6-9b36-913d465e8dd1.png)
 
 ### Material_lighting_pass
 
 There is no background fill, texture values are in the linear color space & hdr values are just clamped to the range [0, 1].
 
-![tex_material_lighting_result](../../../screenshots/deferred_lighting_renderer/5_material_lighting_pass.png)
+![tex_material_lighting_result](https://cloud.githubusercontent.com/assets/10673999/20030725/ae336be2-a37b-11e6-94e8-dee212139334.png)
