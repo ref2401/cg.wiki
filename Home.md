@@ -1,5 +1,5 @@
 
-# Wanna implement
+## Wanna implement
 1. lighting.
 	- [Layered Car Paint Shader](http://www.chrisoat.com/papers/Oat-Tatarchuk-Isidoro-Layered_Car_Paint_Shader_Print.pdf)
 	- physically based lighting
@@ -28,7 +28,7 @@
 	- particle system. Depth test also writes particle sprites into stream output.
 	Later, material pass uses stream output buffer as it's input, to render particles.
 
-# TODO
+## TODO
 0. main loop. pump_sys_messages is an update routine as well. move into the update loop.
 1. Static_vertex_spec owns 2 Static_buffers
 2. Static_vertex_spec default ctor
