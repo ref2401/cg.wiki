@@ -27,12 +27,6 @@
 10. point sprites
 	- particle system. Depth test also writes particle sprites into stream output.
 	Later, material pass uses stream output buffer as it's input, to render particles.
-11. wavefront loading
-	- compute_tangent_h. different normals. if normal0 = normal1 then tangetn_h0 = tangent_h1
-	- shared vertices
-	- several models (objects) in a single .obj file
-	- crytek sponza 
-	- light house
 
 # TODO
 0. main loop. pump_sys_messages is an update routine as well. move into the update loop.
@@ -66,3 +60,7 @@
 14. Mark struct/class final if it's not meant to be inherited. e.g. float{2/3/4}
 15. set_uniform overload funcs instead of function template specs. (set_uniform_array too if it's possible)
 16. deferred_lighting_renderer specular term is visible at the opposite side of the teapot
+17. wavefront loading
+	- several models (objects) in a single .obj file
+	- crytek sponza 
+	- light house
