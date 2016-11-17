@@ -21,6 +21,7 @@
 	- triangle sample kernel in textur space. orient it in the same hemisphere with a texel's normal.
 6. AA
 	- FXAA, MSAA, MLAA, SMAA
+	- https://software.intel.com/en-us/articles/adaptive-screen-space-ambient-occlusion
 7. Cubemap
 8. Terrain
 9. Fibers base engine (simulation, visibility check & renderer params submition)
