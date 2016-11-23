@@ -65,6 +65,6 @@
 	- crytek sponza 
 	- light house
 18. init.cmd
-	- Fix Release mode when Assimp crew fixes it. 
+	- Fix Release mode when Assimp crew fixes it. (linker input bin_release_libs/.lib) 
 	- See Assimp & MS switches [link](http://www.assimp.org/lib_html/install.html).
 
