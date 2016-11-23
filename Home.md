@@ -64,11 +64,7 @@
 17. Models
 	- crytek sponza 
 	- light house
-18. prepare.cmd
-	- clear prev (cmake or remove dirs)
-	- git upload submodules
-	- make dir: bin_debug, bin_release, libs, ...
-	- cmake create project into the specified dir
-	- devenv /Build Debug INSTALL.vcxproj
-	- copy .libs into cg/libs & .dlls into cg/bin_{debug/release}
+18. init.cmd
+	- Fix Release mode when Assimp crew fixes it. 
+	- See Assimp & MS switches [link](http://www.assimp.org/lib_html/install.html).
 
