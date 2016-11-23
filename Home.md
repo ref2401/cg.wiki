@@ -61,7 +61,14 @@
 14. Mark struct/class final if it's not meant to be inherited. e.g. float{2/3/4}
 15. set_uniform overload funcs instead of function template specs. (set_uniform_array too if it's possible)
 16. deferred_lighting_renderer specular term is visible at the opposite side of the teapot
-17. wavefront loading
-	- several models (objects) in a single .obj file
+17. Models
 	- crytek sponza 
 	- light house
+18. prepare.cmd
+	- clear prev (cmake or remove dirs)
+	- git upload submodules
+	- make dir: bin_debug, bin_release, libs, ...
+	- cmake create project into the specified dir
+	- cl compile .sln file
+	- copy .libs into cg/libs & .dlls into cg/bin_{debug/release}
+
