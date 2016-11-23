@@ -69,6 +69,6 @@
 	- git upload submodules
 	- make dir: bin_debug, bin_release, libs, ...
 	- cmake create project into the specified dir
-	- cl compile .sln file
+	- devenv /Build Debug INSTALL.vcxproj
 	- copy .libs into cg/libs & .dlls into cg/bin_{debug/release}
 
