@@ -24,4 +24,4 @@ The example uses famous `Bob Lamp` model which has 1 animation. Also there is a 
 
 Vertices of such animated model has the following format: position, normal, texture coordinates, 4 bone indices and 4 bone weights. Vertex shader gets appropriate bones' matrices from `StructuredBuffer<float4x4>` by bone indices and uses bone weights to interpolate the outcome vertex position. 
 
-Actually the vertex shader is pretty simple. The main burden is to load a model with it's animations, compose vertex data (including bone indices and weights) and implement animation algorithm which computes bone matrices for each frame preserving bone hierarchy.
+Actually the vertex shader is pretty simple. The main challenge is to load a model with its animations, compose vertex data (including bone indices and weights) and implement animation algorithm which computes bone matrices for each frame preserving bone hierarchy.
