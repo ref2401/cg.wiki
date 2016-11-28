@@ -3,7 +3,7 @@ The sole purpose of this project is learning DirectX 11 api. [Practical Renderin
 [Chapter 8. Mesh Rendering](#chapter-8-mesh-rendering)
 
 ##Chapter 8. Mesh Rendering
-- [Static mesh rendering example](#static-mesh-rendering)
+- [Static mesh rendering](#static-mesh-rendering)
 - [Vertex skinning](#vertex-skinning)
 
 ### Static mesh rendering
