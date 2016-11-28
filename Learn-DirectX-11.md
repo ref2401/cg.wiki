@@ -1,7 +1,7 @@
 The sole purpose of this project is learning DirectX 11 api. [Practical Rendering and Computation with Direct3D 11](https://www.amazon.com/Practical-Rendering-Computation-Direct3D-11/dp/1568817207/ref=tmm_hrd_swatch_0?_encoding=UTF8&qid=&sr=) book is used as the main source of knowledge. The second part of the book is composed of various rendering techniques and examples. Most of these examples will be implemented in the project (from very basic up to some advanced techniques). The implementation process follows the structure of the book.
 
 [Chapter 8. Mesh Rendering](## Chapter 8. Mesh Rendering)
-	[Static mesh rendering example](### Static mesh rendering example)
+- [Static mesh rendering example](### Static mesh rendering example)
 
 ## Chapter 8. Mesh Rendering
 ### Static mesh rendering example
