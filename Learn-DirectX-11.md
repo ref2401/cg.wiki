@@ -20,3 +20,8 @@ The main goals are:
 ### Vertex skinning
 | [ ![vertex_skinning_example_01](https://cloud.githubusercontent.com/assets/10673999/20681798/4684c61a-b5b6-11e6-9d08-117720665c02.png) ](https://cloud.githubusercontent.com/assets/10673999/20681716/d910e6c2-b5b5-11e6-9c33-c37779c69b52.png) | [ ![vertex_skinning_example_02](https://cloud.githubusercontent.com/assets/10673999/20681812/5681dd5a-b5b6-11e6-950e-c31d73b09c72.png) ](https://cloud.githubusercontent.com/assets/10673999/20681802/4a91d900-b5b6-11e6-9857-db0b7905ee17.png) | [ ![vertex_skinning_example_03](https://cloud.githubusercontent.com/assets/10673999/20681834/662dcb74-b5b6-11e6-84a7-9839fda2ff8f.png) ](https://cloud.githubusercontent.com/assets/10673999/20681823/5b3e3230-b5b6-11e6-80d9-a3d3161ca86e.png) |
 | --- | --- | --- |
+The example uses famous `Bob Lamp` model which has 1 animation. Also there is a directional light source on the scene. 
+
+Vertices of such animated model has the following format: position, normal, texture coordinates, 4 bone indices and 4 bone weights. Vertex shader gets appropriate bones' matrices from `StructuredBuffer<float4x4>` by bone indices and uses bone weights to interpolate the outcome vertex position. 
+
+Actually the vertex shader is pretty simple. The main burden is to load a model with it's animations, compose vertex data (including bone indices and weights) and implement animation algorithm which computes bone matrices for each frame preserving bone hierarchy.
