@@ -3,10 +3,10 @@ The sole purpose of this project is learning DirectX 11 api. [Practical Renderin
 [Chapter 8. Mesh Rendering](#chapter-8-mesh-rendering)
 
 ##Chapter 8. Mesh Rendering
-- [Static mesh rendering example](#static-mesh-rendering-example)
+- [Static mesh rendering example](#static-mesh-rendering)
 - [Vertex skinning](#vertex-skinning)
 
-### Static mesh rendering example
+### Static mesh rendering
 [ ![static_mesh_example](https://cloud.githubusercontent.com/assets/10673999/20491926/04ff973e-b024-11e6-861f-bf29025522c7.png) ] (https://cloud.githubusercontent.com/assets/10673999/20491185/9f5b4d62-b021-11e6-8aa7-504a1caf35bc.png)
 
 The example is pretty simple but it is a good point to start implementing more sophisticated techniques. There are a cube and directional light source on the scene. 
