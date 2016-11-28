@@ -18,3 +18,5 @@ The main goals are:
 * Set up the pipeline and draw the scene.
 
 ### Vertex skinning
+| [ ![vertex_skinning_example_01](https://cloud.githubusercontent.com/assets/10673999/20681798/4684c61a-b5b6-11e6-9d08-117720665c02.png) ](https://cloud.githubusercontent.com/assets/10673999/20681716/d910e6c2-b5b5-11e6-9c33-c37779c69b52.png) | [ ![vertex_skinning_example_02](https://cloud.githubusercontent.com/assets/10673999/20681812/5681dd5a-b5b6-11e6-950e-c31d73b09c72.png) ](https://cloud.githubusercontent.com/assets/10673999/20681802/4a91d900-b5b6-11e6-9857-db0b7905ee17.png) | [ ![vertex_skinning_example_03](https://cloud.githubusercontent.com/assets/10673999/20681834/662dcb74-b5b6-11e6-84a7-9839fda2ff8f.png) ](https://cloud.githubusercontent.com/assets/10673999/20681823/5b3e3230-b5b6-11e6-80d9-a3d3161ca86e.png) |
+| --- | --- | --- |
