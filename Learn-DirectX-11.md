@@ -5,6 +5,7 @@ The sole purpose of this project is learning DirectX 11 api. [Practical Renderin
 ##Chapter 8. Mesh Rendering
 - [Static mesh rendering](#static-mesh-rendering)
 - [Vertex skinning](#vertex-skinning)
+- [Displacement mapping](#displacement-mapping)
 
 ### Static mesh rendering
 [ ![static_mesh_example](https://cloud.githubusercontent.com/assets/10673999/20491926/04ff973e-b024-11e6-861f-bf29025522c7.png) ] (https://cloud.githubusercontent.com/assets/10673999/20491185/9f5b4d62-b021-11e6-8aa7-504a1caf35bc.png)
@@ -25,3 +26,5 @@ The example uses famous `Bob Lamp` model which has 1 animation. Also there is a 
 Vertices of such animated model has the following format: position, normal, texture coordinates, 4 bone indices and 4 bone weights. Vertex shader gets appropriate bones' matrices from `StructuredBuffer<float4x4>` by bone indices and uses bone weights to interpolate the outcome vertex position. 
 
 Actually the vertex shader is pretty simple. The main challenge is to load a model with its animations, compose vertex data (including bone indices and weights) and implement animation algorithm which computes bone matrices for each frame preserving bone hierarchy.
+
+### Displacement mapping
