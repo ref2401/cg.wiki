@@ -8,7 +8,7 @@ The sole purpose of this project is learning DirectX 11 api. [Practical Renderin
 - [Displacement mapping](#displacement-mapping)
 
 ### Static mesh rendering
-[ ![static_mesh_example](https://cloud.githubusercontent.com/assets/10673999/20491926/04ff973e-b024-11e6-861f-bf29025522c7.png) ] (https://cloud.githubusercontent.com/assets/10673999/20491185/9f5b4d62-b021-11e6-8aa7-504a1caf35bc.png)
+[ ![static_mesh_example](https://cloud.githubusercontent.com/assets/10673999/20767969/36eb9dee-b74d-11e6-9758-c150ec34178c.png) ] (https://cloud.githubusercontent.com/assets/10673999/20767957/3101eab4-b74d-11e6-84da-9e771f249076.png)
 
 The example is pretty simple but it is a good point to start implementing more sophisticated techniques. There are a cube and directional light source on the scene. 
 
