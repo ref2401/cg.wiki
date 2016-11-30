@@ -28,3 +28,5 @@ Vertices of such animated model has the following format: position, normal, text
 Actually the vertex shader is pretty simple. The main challenge is to load a model with its animations, compose vertex data (including bone indices and weights) and implement animation algorithm which computes bone matrices for each frame preserving bone hierarchy.
 
 ### Displacement mapping
+| [ ![displacement_mapping_wireframe](https://cloud.githubusercontent.com/assets/10673999/20767561/c7331a1e-b74b-11e6-8d7d-22fffa1af186.png) ](https://cloud.githubusercontent.com/assets/10673999/20767560/c3d1e652-b74b-11e6-9d21-3473bd44f7d1.png) | [ ![displacement_mapping_solid](https://cloud.githubusercontent.com/assets/10673999/20767575/d81e7e0e-b74b-11e6-9379-d9baf36bbbed.png) ](https://cloud.githubusercontent.com/assets/10673999/20767564/ce62361c-b74b-11e6-901e-de3b55830aa6.png) |
+| --- | --- |
