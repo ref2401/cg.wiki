@@ -17,15 +17,16 @@
 4. Reflection
 	- Screen space reflection
 	- Environment mapping (buddha)
-5. SSAO 
+5. Hair
+	- http://benedikt-bitterli.me/pchfm/ (http://pbrt.org/hair.pdf)
+6. SSAO 
 	- Horizon-Base Ambient Occlusion +
 	- triangle sample kernel in textur space. orient it in the same hemisphere with a texel's normal.
-6. AA
+7. AA
 	- FXAA, MSAA, MLAA, SMAA
 	- https://software.intel.com/en-us/articles/adaptive-screen-space-ambient-occlusion
-7. Cubemap
-8. Terrain
-9. Fibers base engine (simulation, visibility check & renderer params submition)
+8. Cubemap
+9. Terrain
 10. point sprites
 	- particle system. Depth test also writes particle sprites into stream output.
 	Later, material pass uses stream output buffer as it's input, to render particles.
