@@ -12,7 +12,8 @@
 	- the PBR book (Oren Nauar, Torrence, Anisotropic). mitsuba-renderer.
 2. Shadows
 	- shadow volume. geometry shader outputs silhouette. rasterizer writes to stencil buffer.
-3. light scattering (GPU Pro 5)
+3. Light Scattering (GPU Pro 5)
+	http://www.scratchapixel.com/lessons/procedural-generation-virtual-worlds/simulating-sky
 4. Reflection
 	- Screen space reflection
 	- Environment mapping (buddha)
