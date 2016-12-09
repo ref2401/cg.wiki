@@ -9,3 +9,6 @@ http://graphics.pixar.com/library/CurlyHairB/paper.pdf
 https://pdfs.semanticscholar.org/aad3/f246c97962540cfcb1a0e1e58ac285b998e6.pdf
 
 http://gfx.cs.princeton.edu/pubs/Luo_2013_SHC/structure-hair.pdf
+
+fur
+http://www.cs.otago.ac.nz/staffpriv/mccane/publications/fur_simulation.pdf
