@@ -3,13 +3,14 @@
 1. lighting.
 	- [Layered Car Paint Shader](http://www.chrisoat.com/papers/Oat-Tatarchuk-Isidoro-Layered_Car_Paint_Shader_Print.pdf)
 	- physically based lighting
-	Walter GGX https://www.cs.cornell.edu/~srm/publications/EGSR07-btdf.pdf
-	https://readyatdawn.sharefile.com/share?#/view/s9dc3fcc9c7b4a118
+		- Walter GGX https://www.cs.cornell.edu/~srm/publications/EGSR07-btdf.pdf
+		- https://readyatdawn.sharefile.com/share?#/view/s9dc3fcc9c7b4a118
+		- the PBR book (Oren Nauar, Torrence, Anisotropic). & mitsuba-renderer.
+		- Half-vector-based BRDFs vs Reflection-vectorbased BRDFs. (Akenine-Moller)
 	- image-based lighting
 	- spherical harmonics
 	- Volumetric Lighting
 	- global illumination lighting solutions. 3D textures.
-	- the PBR book (Oren Nauar, Torrence, Anisotropic). mitsuba-renderer.
 2. Shadows
 	- shadow volume. geometry shader outputs silhouette. rasterizer writes to stencil buffer.
 3. Light Scattering (GPU Pro 5)
