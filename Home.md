@@ -7,6 +7,7 @@
 		- https://readyatdawn.sharefile.com/share?#/view/s9dc3fcc9c7b4a118
 		- the PBR book (Oren Nauar, Torrence, Anisotropic). & mitsuba-renderer.
 		- Half-vector-based BRDFs vs Reflection-vectorbased BRDFs. (Akenine-Moller)
+		- https://en.wikipedia.org/wiki/List_of_common_shading_algorithms
 	- image-based lighting
 	- spherical harmonics
 	- Volumetric Lighting
