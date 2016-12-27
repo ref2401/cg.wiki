@@ -47,6 +47,7 @@
 	- mouse wheel
 	- keyboard
 	- fullscreen (F11), max/min window
+	https://github.com/powervr-graphics/Native_SDK/blob/4.1/Framework/PVRShell/OS/Windows/ShellOS.cpp
 9. cg/rnd/utility/filter.h
 	- Compute kernel and pass it to Filter_shader_program. There shoudl be only one shader that takes kernel as uniform array.
 	- Gaussian kernel. Sharp/mid/soft peak
