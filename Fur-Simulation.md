@@ -5,4 +5,5 @@ http://developer.download.nvidia.com/SDK/10/direct3d/Source/Fur/doc/FurShellsAnd
 
 Lighting
 - Diffuse & Specular terms - GPU Pro 5
-- Subsurface Scattering GPU Pro 2
+- Subsurface Scattering - GPU Pro 2
+- Anisotropy (Specular) - GPU Pro 2
