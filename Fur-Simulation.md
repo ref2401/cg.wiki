@@ -6,5 +6,6 @@ Lighting
 - Diffuse & Specular terms - GPU Pro 5
 - Subsurface Scattering - GPU Pro 2
 - Anisotropy (Specular) - GPU Pro 2
-Wetness
+
+Wetness, Clumps
 http://web.media.mit.edu/~bandy/fur/
