@@ -12,3 +12,4 @@ http://web.media.mit.edu/~bandy/fur/
 
 TODO:
 - Strand length -> Strand_properties. Store dir_to_curr & curr_length.
+- Fix: Model matrix scale component impacts on gravity. It mustn't.
