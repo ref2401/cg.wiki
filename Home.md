@@ -12,6 +12,7 @@
 	- spherical harmonics
 	- Volumetric Lighting
 	- global illumination lighting solutions. 3D textures.
+	- Area light https://eheitzresearch.wordpress.com/415-2/
 2. Shadows
 	- shadow volume. geometry shader outputs silhouette. rasterizer writes to stencil buffer.
 3. Light Scattering (GPU Pro 5)
