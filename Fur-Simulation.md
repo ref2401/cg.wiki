@@ -3,7 +3,7 @@
 
 ## Bibliography
 1. [Nvidia - Fur (using Shells and Fins)](http://developer.download.nvidia.com/SDK/10/direct3d/Source/Fur/doc/FurShellsAndFins.pdf)
-2. [AMD Practical Real-Time Hair Rendering and Shading](http://amd-dev.wpengine.netdna-cdn.com/wordpress/media/2012/10/Scheuermann_HairSketchSlides.pdf)
+2. [AMD - Practical Real-Time Hair Rendering and Shading](http://amd-dev.wpengine.netdna-cdn.com/wordpress/media/2012/10/Scheuermann_HairSketchSlides.pdf)
 3. [Curling and Clumping Fur Represented by Texture Layers](http://web.media.mit.edu/~bandy/fur/), [Paper](http://web.media.mit.edu/~bandy/fur/CGI10fur.pdf)
 4. [GPU Pro 6: Animated Characters with Shell Fur for Mobile Devices] (https://www.amazon.com/GPU-Pro-Advanced-Rendering-Techniques/dp/1482264617)
 5. [Georgios Papaioannou - A Simple and Fast Technique for Fur Rendering](http://graphics.cs.aueb.gr/users/gepap/docs/fur2002.pdf)
