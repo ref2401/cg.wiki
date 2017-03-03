@@ -1,6 +1,7 @@
 The sole purpose of this project is learning DirectX 11 api. [Practical Rendering and Computation with Direct3D 11](https://www.amazon.com/Practical-Rendering-Computation-Direct3D-11/dp/1568817207/ref=tmm_hrd_swatch_0?_encoding=UTF8&qid=&sr=) book is used as the main source of knowledge. The second part of the book is composed of various rendering techniques and examples. Most of these examples will be implemented in the project (from very basic up to some advanced techniques). The implementation process follows the structure of the book.
 
-[Chapter 8. Mesh Rendering](#chapter-8-mesh-rendering)
+* [Chapter 8. Mesh Rendering](#chapter-8-mesh-rendering)
+* [Chapter 9. Dynamic Tessellation](#chapter-9-dynamic-tessellation)
 
 ##Chapter 8. Mesh Rendering
 - [Static mesh rendering](#static-mesh-rendering)
@@ -32,3 +33,10 @@ Actually the vertex shader is pretty simple. The main challenge is to load a mod
 | --- | --- |
 The original example from the book processes an animated mesh. Vertex shader does vertex skinning and then tessellation shaders tessellate skinned vertices (control points). The implementation skips vertex skinning part (see [previous example](#vertex-skinning)).
 There are no vertex and index buffers. Vertex shader creates 2 triangles which form a quad and passes 2 patches (3 control points each) to the hull shader. Hull shader conveys control points’ attributes and selects the maximum inner/outer tessellation factors. There are no any smart LOD-based decisions made (naive implementation). Domain shader gets patches, samples the displacement map and emits new vertices. In addition a normal map is used to lit the displaced surface properly.
+
+##Chapter 9. Dynamic Tessellation
+- [Terrain tessellation](#terrain-tessellation)
+
+### Terrain tessellation
+| [ ![terrain_tessellation_00](https://cloud.githubusercontent.com/assets/10673999/23546193/8a1bceac-000f-11e7-9f41-5bdc8cf56c31.png) ](https://cloud.githubusercontent.com/assets/10673999/23546189/870a7056-000f-11e7-81a9-e8872477623c.png) | [ ![terrain_tessellation_01](https://cloud.githubusercontent.com/assets/10673999/23546205/910121e0-000f-11e7-9362-c6a6a6fbd0f5.png) ](https://cloud.githubusercontent.com/assets/10673999/23546199/8c5baf2a-000f-11e7-8afb-473b6fe69f1b.png) |
+| --- | --- |
