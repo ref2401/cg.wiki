@@ -40,3 +40,5 @@ There are no vertex and index buffers. Vertex shader creates 2 triangles which f
 ### Terrain tessellation
 | [ ![terrain_tessellation_00](https://cloud.githubusercontent.com/assets/10673999/23546193/8a1bceac-000f-11e7-9f41-5bdc8cf56c31.png) ](https://cloud.githubusercontent.com/assets/10673999/23546189/870a7056-000f-11e7-81a9-e8872477623c.png) | [ ![terrain_tessellation_01](https://cloud.githubusercontent.com/assets/10673999/23546205/910121e0-000f-11e7-9362-c6a6a6fbd0f5.png) ](https://cloud.githubusercontent.com/assets/10673999/23546199/8c5baf2a-000f-11e7-8afb-473b6fe69f1b.png) |
 | --- | --- |
+The terrain geometry is represented by a flat grid on the XZ plane in 3D space.
+The majority of the work is been done in the hull shader constant function, which determines the LOD for the current patch (a cell of the terrain grid), using the patch being rendered, as well as its four immediate neighbors. The main hull shader acts as a simple pass-through of the four corner vertices for the current patch. The domain shader takes the tessellated locations and generates the actual terrain geometry that will finally be rasterized.
