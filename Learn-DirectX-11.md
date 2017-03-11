@@ -67,4 +67,4 @@ The example implements a compute shader which takes an input image and filters i
 ### Bilateral filter
 [ ![bilateral_filter_00](https://cloud.githubusercontent.com/assets/10673999/23823520/5006389e-0675-11e7-8fec-87db347e350d.png) ](https://cloud.githubusercontent.com/assets/10673999/23823521/5333a3d0-0675-11e7-9e00-a78db69a1863.png)
 
-The example implements a compute shader which takes an input image and filters it using the **bilateral filter**. The *bilateral filter* is not a separable filter which means it's not mathematically correct to use the two passes approach from the [gaussian filter example](#gaussian-filter). However, in many cases it is still ok to use a separable implementation which is done in the example.
+The example implements a compute shader which takes an input image and filters it using the **bilateral filter**. The *bilateral filter* is not a separable filter which means it's not mathematically correct to use the two pass approach from the [gaussian filter example](#gaussian-filter). However, in many cases it is still ok to use a separable implementation which is done in the example.
