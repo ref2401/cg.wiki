@@ -55,8 +55,12 @@ The example is an enhanced version of the [terrain tessellation example](#terrai
 
 ##Chapter 10. Image Processing
 - [Gaussian filter](#gaussian-filter)
+- [Bilateral filter](#bilateral-filter)
 
 ### Gaussian filter
 [ ![gaussian_filter_00](https://cloud.githubusercontent.com/assets/10673999/23822121/a9596282-0656-11e7-93b5-2aecc252f6e7.png) ](https://cloud.githubusercontent.com/assets/10673999/23822122/ac9a59ec-0656-11e7-9346-8921f5e2d028.png)
 
 The example implements a compute shader which takes an input image and filters it using Gaussian filter. Gaussian filter is a separable filter which is exploited in the example. First the input image is filtered horizontally and the vertically. The input texture sampling direction is controlled in the compute shader by the `g_offset_dir` parameter.
+
+### Bilateral filter
+[ ![bilateral_filter_00](https://cloud.githubusercontent.com/assets/10673999/23823520/5006389e-0675-11e7-8fec-87db347e350d.png) ](https://cloud.githubusercontent.com/assets/10673999/23823521/5333a3d0-0675-11e7-9e00-a78db69a1863.png)
