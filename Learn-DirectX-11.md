@@ -3,6 +3,8 @@ The sole purpose of this project is learning DirectX 11 api. [Practical Renderin
 * [Chapter 8. Mesh Rendering](#chapter-8-mesh-rendering)
 * [Chapter 9. Dynamic Tessellation](#chapter-9-dynamic-tessellation)
 * [Chapter 10. Image Processing](#chapter-10-image-processing)
+* It seems like I am not going to implement the rest of the examples from the book. The main 
+reason is that I got confident enough with dx11 and want to implement more advanced techniques by myself.
 
 ##Chapter 8. Mesh Rendering
 - [Static mesh rendering](#static-mesh-rendering)
