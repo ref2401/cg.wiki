@@ -52,6 +52,9 @@ The majority of the work is been done in the hull shader constant function, whic
 ![displacement_map](https://cloud.githubusercontent.com/assets/10673999/23708597/84b65e02-0427-11e7-8da4-71dde6c24133.png)
 
 ##Chapter 10. Image Processing
+- [Gaussian filter](#gaussian-filter)
+
+### Gaussian filter
 [ ![gaussian_filter_00](https://cloud.githubusercontent.com/assets/10673999/23822121/a9596282-0656-11e7-93b5-2aecc252f6e7.png) ](https://cloud.githubusercontent.com/assets/10673999/23822122/ac9a59ec-0656-11e7-9346-8921f5e2d028.png)
 
 The example implements a compute shader which takes an input image and filters it using Gaussian filter. Gaussian filter is a separable filter which is exploited in the example. First the input image is filtered horizontally and the vertically. The input texture sampling direction is controlled in the compute shader by the `g_offset_dir` parameter.
