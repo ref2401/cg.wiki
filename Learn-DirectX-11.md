@@ -51,6 +51,9 @@ The majority of the work is been done in the hull shader constant function, whic
 
 ![displacement_map](https://cloud.githubusercontent.com/assets/10673999/23708597/84b65e02-0427-11e7-8da4-71dde6c24133.png)
 
+The example is an enhanced version of the terrain tessellation example. The main idea is that the the camera distance value is not completely reliable measure of the tessellation. Some patches have to be heavily tessellated due to their geometry complexity. To estimate the geometry complexity for each patch we can compute some kind of smoothness factor of the patch.
+This computation step is done once by a compute shader. The shader takes the height map as its input and output the resulting 2D texture contains smoothness(coplanarity) values for each patch. These values are used by the hull shader’s constant function to compute the tessellation factors.
+
 ##Chapter 10. Image Processing
 - [Gaussian filter](#gaussian-filter)
 
