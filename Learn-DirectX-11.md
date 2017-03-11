@@ -2,6 +2,7 @@ The sole purpose of this project is learning DirectX 11 api. [Practical Renderin
 
 * [Chapter 8. Mesh Rendering](#chapter-8-mesh-rendering)
 * [Chapter 9. Dynamic Tessellation](#chapter-9-dynamic-tessellation)
+* [Chapter 10. Image Processing](#chapter-10-image-processing)
 
 ##Chapter 8. Mesh Rendering
 - [Static mesh rendering](#static-mesh-rendering)
@@ -49,3 +50,6 @@ The majority of the work is been done in the hull shader constant function, whic
 | --- | --- | --- |
 
 ![displacement_map](https://cloud.githubusercontent.com/assets/10673999/23708597/84b65e02-0427-11e7-8da4-71dde6c24133.png)
+
+##Chapter 10. Image Processing
+[ ![gaussian_filter_00](https://cloud.githubusercontent.com/assets/10673999/23822121/a9596282-0656-11e7-93b5-2aecc252f6e7.png) ](https://cloud.githubusercontent.com/assets/10673999/23822122/ac9a59ec-0656-11e7-9346-8921f5e2d028.png)
