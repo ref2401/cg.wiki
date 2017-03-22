@@ -1,6 +1,7 @@
-## Bibliography
-- [GPU Gems 2. Per-Pixel Displacement Mapping with Distance Functions.](http://http.developer.nvidia.com/GPUGems2/gpugems2_chapter08.html)
+## TODO
+real displacement in vertex shader
 
+## Bibliography
 - Parallax Occlusion Mapping
 
 Practical Parallax Occlusion Mapping with Approximate Soft Shadow. Tatarchuk
