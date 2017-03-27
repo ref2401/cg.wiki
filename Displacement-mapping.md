@@ -2,7 +2,7 @@
 real displacement in vertex shader
 
 ## Bibliography
-- Parallax Occlusion Mapping
+- Parallax Occlusion Mapping (ShaderX3, ShaderX5)
 
 Practical Parallax Occlusion Mapping with Approximate Soft Shadow. Tatarchuk
 https://pdfs.semanticscholar.org/c67f/3aea1f7044fd9e174aedc0210ffb85e40a81.pdf
