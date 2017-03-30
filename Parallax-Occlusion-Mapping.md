@@ -1,7 +1,7 @@
 | [ ![parallax_occlusion_mappin_01](https://cloud.githubusercontent.com/assets/10673999/24510878/0e42cef6-1573-11e7-92a1-d1c92f46f987.png)](https://cloud.githubusercontent.com/assets/10673999/24510882/10dc7f90-1573-11e7-94e0-d8f70c260838.png) | [ ![parallax_occlusion_mappin_02](https://cloud.githubusercontent.com/assets/10673999/24510888/13c17332-1573-11e7-93ff-063df04ba687.png)](https://cloud.githubusercontent.com/assets/10673999/24510889/156fb162-1573-11e7-8217-6afaf0bd5dc4.png) | [ ![parallax_occlusion_mappin_03](https://cloud.githubusercontent.com/assets/10673999/24510898/1cc14c78-1573-11e7-926a-c439e2199327.png)](https://cloud.githubusercontent.com/assets/10673999/24510902/1eae7cc2-1573-11e7-8467-a5cfc5916b16.png) | [ ![parallax_occlusion_mappin_04](https://cloud.githubusercontent.com/assets/10673999/24510906/21151e1c-1573-11e7-987f-8d0736f4c046.png)](https://cloud.githubusercontent.com/assets/10673999/24510909/22a89862-1573-11e7-98e7-3b4efe1cc1f4.png) |
 | --- | --- | --- | --- |
 
-To get better results increase min/max sample coun values. ```Parallax_occlusion_mapping::init_materials```
+To get better results increase min/max sample count values. See the ```Parallax_occlusion_mapping::init_materials``` method.
 
 ## Bibliography
 - [ShaderX3: Parallax Occlusion Mapping](https://www.amazon.com/ShaderX3-Advanced-Rendering-DirectX-Graphics/dp/1584503572/ref=sr_1_1?s=books&ie=UTF8&qid=1490885038&sr=1-1&keywords=ShaderX3%3A)
