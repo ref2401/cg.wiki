@@ -12,7 +12,7 @@ reason is that I got confident enough with dx11 and want to implement more advan
 - [Displacement mapping](#displacement-mapping)
 
 ### Static mesh rendering
-[ ![static_mesh_example](https://cloud.githubusercontent.com/assets/10673999/20767969/36eb9dee-b74d-11e6-9758-c150ec34178c.png) ] (https://cloud.githubusercontent.com/assets/10673999/20767957/3101eab4-b74d-11e6-84da-9e771f249076.png)
+[ ![static_mesh_example](https://cloud.githubusercontent.com/assets/10673999/20767969/36eb9dee-b74d-11e6-9758-c150ec34178c.png) ](https://cloud.githubusercontent.com/assets/10673999/20767957/3101eab4-b74d-11e6-84da-9e771f249076.png)
 
 The example is pretty simple but it is a good point to start implementing more sophisticated techniques. There are a cube and directional light source on the scene. 
 
@@ -25,6 +25,7 @@ The main goals are:
 ### Vertex skinning
 | [ ![vertex_skinning_example_01](https://cloud.githubusercontent.com/assets/10673999/20768279/60988246-b74e-11e6-81b7-d3feb6f39715.png) ](https://cloud.githubusercontent.com/assets/10673999/20768277/5e277008-b74e-11e6-9225-36905d560e79.png) | [ ![vertex_skinning_example_02](https://cloud.githubusercontent.com/assets/10673999/20768284/652349c2-b74e-11e6-8352-2928067ec09a.png) ](https://cloud.githubusercontent.com/assets/10673999/20768282/627a0da0-b74e-11e6-983b-37c4fc696961.png) | [ ![vertex_skinning_example_03](https://cloud.githubusercontent.com/assets/10673999/20768292/68a5016c-b74e-11e6-88a2-c25ac69fbd28.png) ](https://cloud.githubusercontent.com/assets/10673999/20768289/6708d9b4-b74e-11e6-9e7d-9014c9d99fd3.png) |
 | --- | --- | --- |
+
 The example uses famous `Bob Lamp` model which has 1 animation. Also there is a directional light source on the scene. 
 
 Vertices of such animated model has the following format: position, normal, texture coordinates, 4 bone indices and 4 bone weights. Vertex shader gets appropriate bones' matrices from `StructuredBuffer<float4x4>` by bone indices and uses bone weights to interpolate the outcome vertex position. 
@@ -34,6 +35,7 @@ Actually the vertex shader is pretty simple. The main challenge is to load a mod
 ### Displacement mapping
 | [ ![displacement_mapping_wireframe](https://cloud.githubusercontent.com/assets/10673999/20767561/c7331a1e-b74b-11e6-8d7d-22fffa1af186.png) ](https://cloud.githubusercontent.com/assets/10673999/20767560/c3d1e652-b74b-11e6-9d21-3473bd44f7d1.png) | [ ![displacement_mapping_solid](https://cloud.githubusercontent.com/assets/10673999/20767575/d81e7e0e-b74b-11e6-9379-d9baf36bbbed.png) ](https://cloud.githubusercontent.com/assets/10673999/20767564/ce62361c-b74b-11e6-901e-de3b55830aa6.png) |
 | --- | --- |
+
 The original example from the book processes an animated mesh. Vertex shader does vertex skinning and then tessellation shaders tessellate skinned vertices (control points). The implementation skips vertex skinning part (see [previous example](#vertex-skinning)).
 There are no vertex and index buffers. Vertex shader creates 2 triangles which form a quad and passes 2 patches (3 control points each) to the hull shader. Hull shader conveys control points’ attributes and selects the maximum inner/outer tessellation factors. There are no any smart LOD-based decisions made (naive implementation). Domain shader gets patches, samples the displacement map and emits new vertices. In addition a normal map is used to lit the displaced surface properly.
 
@@ -44,6 +46,7 @@ There are no vertex and index buffers. Vertex shader creates 2 triangles which f
 ### Terrain tessellation
 | [ ![terrain_tessellation_00](https://cloud.githubusercontent.com/assets/10673999/23546193/8a1bceac-000f-11e7-9f41-5bdc8cf56c31.png) ](https://cloud.githubusercontent.com/assets/10673999/23546189/870a7056-000f-11e7-81a9-e8872477623c.png) | [ ![terrain_tessellation_01](https://cloud.githubusercontent.com/assets/10673999/23546205/910121e0-000f-11e7-9362-c6a6a6fbd0f5.png) ](https://cloud.githubusercontent.com/assets/10673999/23546199/8c5baf2a-000f-11e7-8afb-473b6fe69f1b.png) |
 | --- | --- |
+
 The terrain geometry is represented by a flat grid on the XZ plane in 3D space.
 The majority of the work is been done in the hull shader constant function, which determines the LOD for the current patch (a cell of the terrain grid), using the patch being rendered, as well as its four immediate neighbors. The main hull shader acts as a simple pass-through of the four corner vertices for the current patch. The domain shader takes the tessellated locations and generates the actual terrain geometry that will finally be rasterized.
 
