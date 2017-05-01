@@ -12,8 +12,6 @@
 4. Reflection
 	- Screen space reflection
 	- Environment mapping (buddha)
-5. Hair
-	- http://benedikt-bitterli.me/pchfm/ (http://pbrt.org/hair.pdf)
 6. SSAO 
 	- Horizon-Base Ambient Occlusion +
 	- triangle sample kernel in textur space. orient it in the same hemisphere with a texel's normal.
