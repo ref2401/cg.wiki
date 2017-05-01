@@ -1,17 +1,9 @@
-
 ## Wanna implement
 1. lighting.
 	- [Layered Car Paint Shader](http://www.chrisoat.com/papers/Oat-Tatarchuk-Isidoro-Layered_Car_Paint_Shader_Print.pdf)
-	- physically based lighting
-		- Walter GGX https://www.cs.cornell.edu/~srm/publications/EGSR07-btdf.pdf
-		- https://readyatdawn.sharefile.com/share?#/view/s9dc3fcc9c7b4a118
-		- the PBR book (Oren Nauar, Torrence, Anisotropic). & mitsuba-renderer.
-		- Half-vector-based BRDFs vs Reflection-vectorbased BRDFs. (Akenine-Moller)
-		- https://en.wikipedia.org/wiki/List_of_common_shading_algorithms
+	- forward +, tiled forward
 	- image-based lighting
-	- spherical harmonics
 	- Volumetric Lighting
-	- global illumination lighting solutions. 3D textures.
 	- Area light https://eheitzresearch.wordpress.com/415-2/
 2. Shadows
 	- shadow volume. geometry shader outputs silhouette. rasterizer writes to stencil buffer.
@@ -28,11 +20,6 @@
 7. AA
 	- FXAA, MSAA, MLAA, SMAA
 	- https://software.intel.com/en-us/articles/adaptive-screen-space-ambient-occlusion
-8. Cubemap
-9. Terrain
-10. point sprites
-	- particle system. Depth test also writes particle sprites into stream output.
-	Later, material pass uses stream output buffer as it's input, to render particles.
 
 ## TODO
 0. main loop. pump_sys_messages is an update routine as well. move into the update loop.
