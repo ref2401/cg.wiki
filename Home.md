@@ -12,6 +12,7 @@
 4. Reflection
 	- Screen space reflection
 	- Environment mapping (buddha)
+	- http://roar11.com/2015/07/screen-space-glossy-reflections/
 6. SSAO 
 	- Horizon-Base Ambient Occlusion +
 	- triangle sample kernel in textur space. orient it in the same hemisphere with a texel's normal.
