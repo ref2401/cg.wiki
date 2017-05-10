@@ -19,6 +19,8 @@
 7. AA
 	- FXAA, MSAA, MLAA, SMAA
 	- https://software.intel.com/en-us/articles/adaptive-screen-space-ambient-occlusion
+8. SDF
+https://kosmonautblog.wordpress.com/2017/05/09/signed-distance-field-rendering-journey-pt-2/
 
 ## TODO
 1. main loop. pump_sys_messages is an update routine as well. move into the update loop.
