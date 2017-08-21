@@ -1,17 +1,11 @@
 ## Wanna implement
 1. lighting.
 	- [Layered Car Paint Shader](http://www.chrisoat.com/papers/Oat-Tatarchuk-Isidoro-Layered_Car_Paint_Shader_Print.pdf)
-	- forward +, tiled forward
-	- image-based lighting
-	- Volumetric Lighting
 	- Area light https://eheitzresearch.wordpress.com/415-2/
-2. Shadows
-	- shadow volume. geometry shader outputs silhouette. rasterizer writes to stencil buffer.
-3. Light Scattering (GPU Pro 5)
+2. Light Scattering (GPU Pro 5)
 	http://www.scratchapixel.com/lessons/procedural-generation-virtual-worlds/simulating-sky
-4. Reflection
+3. Reflection
 	- Screen space reflection
-	- Environment mapping (buddha)
 	- http://roar11.com/2015/07/screen-space-glossy-reflections/
 6. SSAO 
 	- Horizon-Base Ambient Occlusion +
