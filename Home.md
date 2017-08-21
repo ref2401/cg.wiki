@@ -7,13 +7,13 @@
 3. Reflection
 	- Screen space reflection
 	- http://roar11.com/2015/07/screen-space-glossy-reflections/
-6. SSAO 
+4. SSAO 
 	- Horizon-Base Ambient Occlusion +
 	- triangle sample kernel in textur space. orient it in the same hemisphere with a texel's normal.
-7. AA
+5. AA
 	- FXAA, MSAA, MLAA, SMAA
 	- https://software.intel.com/en-us/articles/adaptive-screen-space-ambient-occlusion
-8. SDF
+6. SDF
 https://kosmonautblog.wordpress.com/2017/05/09/signed-distance-field-rendering-journey-pt-2/
 
 ## TODO
