@@ -10,9 +10,9 @@
 4. SSAO 
 	- Horizon-Base Ambient Occlusion +
 	- triangle sample kernel in textur space. orient it in the same hemisphere with a texel's normal.
+	- https://software.intel.com/en-us/articles/adaptive-screen-space-ambient-occlusion
 5. AA
 	- FXAA, MSAA, MLAA, SMAA
-	- https://software.intel.com/en-us/articles/adaptive-screen-space-ambient-occlusion
 6. SDF
 https://kosmonautblog.wordpress.com/2017/05/09/signed-distance-field-rendering-journey-pt-2/
 
