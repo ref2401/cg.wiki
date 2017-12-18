@@ -6,7 +6,7 @@ The sole purpose of this project is learning DirectX 11 api. [Practical Renderin
 * It seems like I am not going to implement the rest of the examples from the book. The main 
 reason is that I got confident enough with dx11 and want to implement more advanced techniques by myself.
 
-##Chapter 8. Mesh Rendering
+## Chapter 8. Mesh Rendering
 - [Static mesh rendering](#static-mesh-rendering)
 - [Vertex skinning](#vertex-skinning)
 - [Displacement mapping](#displacement-mapping)
@@ -39,7 +39,7 @@ Actually the vertex shader is pretty simple. The main challenge is to load a mod
 The original example from the book processes an animated mesh. Vertex shader does vertex skinning and then tessellation shaders tessellate skinned vertices (control points). The implementation skips vertex skinning part (see [previous example](#vertex-skinning)).
 There are no vertex and index buffers. Vertex shader creates 2 triangles which form a quad and passes 2 patches (3 control points each) to the hull shader. Hull shader conveys control points’ attributes and selects the maximum inner/outer tessellation factors. There are no any smart LOD-based decisions made (naive implementation). Domain shader gets patches, samples the displacement map and emits new vertices. In addition a normal map is used to lit the displaced surface properly.
 
-##Chapter 9. Dynamic Tessellation
+## Chapter 9. Dynamic Tessellation
 - [Terrain tessellation](#terrain-tessellation)
 - [Terrain tessellation with complanarity factor](#terrain-tessellation-with-complanarity-factor)
 
@@ -58,7 +58,7 @@ The majority of the work is been done in the hull shader constant function, whic
 
 The example is an enhanced version of the [terrain tessellation example](#terrain-tessellation). The main idea is that the the camera distance value is not a completely reliable measure of the tessellation. Some patches have to be heavily tessellated due to their geometry complexity. To estimate the geometry complexity for each patch we can compute some kind of smoothness factor of the patch. This computation step is done once by a compute shader. The shader takes the height map as its input and outputs the resulting 2D texture which contains smoothness(coplanarity) values for each patch. These values are used by the hull shader’s constant function to compute the tessellation factors.
 
-##Chapter 10. Image Processing
+## Chapter 10. Image Processing
 - [Gaussian filter](#gaussian-filter)
 - [Bilateral filter](#bilateral-filter)
 
